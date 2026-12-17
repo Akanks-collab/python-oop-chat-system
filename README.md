@@ -1,39 +1,73 @@
+
 # Python OOP Chat System
 
-A simple console-based chat system built using Python OOP concepts.
+A console-based chatroom simulation built using Python and Object-Oriented Programming (OOP).
 
 ## Features
 
-- Create users
-- Join and leave a chatroom
-- Send messages
-- Store chat history
-- Automatically generate unique message IDs
+- Create and manage users
+- Join and leave chatrooms
+- Send and broadcast messages
+- Automatic message ID generation
+- View chat history
+- Display active chatroom users
+- Input validation and error handling
+- Automated unit testing using unittest
 
 ## OOP Concepts Used
 
 - Classes and Objects
-- Constructors (`__init__`)
-- Instance Variables
+- Encapsulation
+- Constructors
 - Class Variables
-- Methods
-- Object Interaction
-- `__str__()` Method
+- Instance Variables
+- Special Methods (__str__)
 
-## Classes
+## Project Structure
 
-### Message
-Stores the sender, message content, and a unique message ID.
+python-oop-chat-system/
+│
+├── chat_system.py
+├── test_chat_system.py
+└── README.md
 
-### User
-Handles joining and leaving chatrooms and sending messages.
+## Technologies Used
 
-### ChatRoom
-Manages users, messages, broadcasting, and chat history.
+- Python 3
+- Object-Oriented Programming
+- unittest
 
 ## How to Run
 
-Make sure Python is installed on your system.
+Run the application:
 
-```bash
-python chat_system.py
+    python chat_system.py
+
+## Run Unit Tests
+
+    python -m unittest -v test_chat_system.py
+
+## Testing
+
+The project includes automated tests for:
+
+- User creation
+- Chatroom membership
+- Duplicate joining
+- Message creation
+- Message validation
+- Chat history
+- Invalid operations
+
+## Future Improvements
+
+- Multiple chatrooms
+- Persistent message storage
+- Real-time messaging using sockets
+- Graphical user interface
+
+## Author
+
+Akanksha Singh
+
+GitHub: https://github.com/Akanks-collab
